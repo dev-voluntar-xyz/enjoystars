@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Create Business</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; text-align: center; }
+        .nav { margin-bottom: 20px; }
+        .nav a { margin: 0 10px; text-decoration: none; color: blue; }
+        form { margin-top: 20px; display: inline-block; text-align: left; }
+        input, button { margin-top: 10px; display: block; width: 100%; padding: 8px; }
+        #setupLink { margin-top: 20px; font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Admin View</h1>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="business.html">Business</a>
+        <a href="client.html">Client</a>
+    </div>
+
+    <h2>Create New Business</h2>
+    <form id="createBusinessForm">
+        <label>Business Name:</label>
+        <input type="text" id="bizName" required>
+
+        <label>Business Email:</label>
+        <input type="email" id="bizEmail" required>
+
+        <label>Stamps Required for Free Item:</label>
+        <input type="number" id="bizStamps" value="10" required>
+
+        <button type="submit">Create Business</button>
+    </form>
+
+    <div id="setupLink"></div>
+
+    <script src="app.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

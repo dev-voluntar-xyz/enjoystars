@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loyalty Cards App</title>
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- QRCode JS -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; text-align: center; }
+        .nav { margin-bottom: 20px; }
+        .nav a { margin: 0 10px; text-decoration: none; color: blue; }
+        .content { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Loyalty Cards App</h1>
+    <div class="nav">
+        <a href="admin.html">Admin</a>
+        <a href="business.html">Business</a>
+        <a href="client.html">Client</a>
+    </div>
+
+    <div class="content">
+        <p>Welcome! Please navigate to one of the views above.</p>
+    </div>
+
+    <!-- Main app init and auth -->
+    <script src="app.js"></script>
+</body>
+</html>
